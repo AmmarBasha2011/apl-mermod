@@ -1,0 +1,20 @@
+{
+  "name": "mermod",
+  "package": "mermod",
+  "version": "1.0.0",
+  "title": "مكتبة mermod — مكتبة mermod للغة APL للغة APL",
+  "description": "مكتبة mermod للغة APL. كلمات عربية للغة APL تلف حزمة mermod.",
+  "entry": "mermod_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mermod"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mermod"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mermod"
+}
