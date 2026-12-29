@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mermod للغة APL
 
 مكتبة mermod للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mermod`.
